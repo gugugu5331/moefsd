@@ -1,0 +1,9 @@
+numpy
+pandas
+pyarrow
+soundfile
+torch
+torchaudio
+torchvision
+huggingface_hub
+reportlab

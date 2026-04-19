@@ -13,6 +13,20 @@ This repository mainly contains:
 - training and evaluation scripts in `scripts/`
 - experiment logs and run directories generated during local research
 
+## Installation
+
+This repository was developed in a local research environment rather than as a packaged library, so the easiest setup is a Python environment with PyTorch and the listed dependencies installed manually.
+
+Example:
+
+```bash
+python -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+```
+
+If you use GPU training, install the PyTorch / torchaudio / torchvision versions that match your CUDA environment.
+
 ## Method Overview
 
 The current detector follows a four-expert design:
@@ -147,6 +161,19 @@ Important note:
 - this repository does not package those datasets
 - local paths in scripts assume they already exist on the machine
 - before running experiments, copy `config/local_asvspoof_env.example.sh` to `config/local_asvspoof_env.sh` and update the paths for your machine
+
+## Quick Start
+
+1. Create and activate your Python environment.
+2. Install dependencies from `requirements.txt`.
+3. Copy the local environment template:
+
+```bash
+cp config/local_asvspoof_env.example.sh config/local_asvspoof_env.sh
+```
+
+4. Edit dataset paths and Python path in `config/local_asvspoof_env.sh`.
+5. Run the training or evaluation script you need.
 
 ## Typical Training Scripts
 
