@@ -1,0 +1,56 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.pytest_cache/
+.mypy_cache/
+
+# Environments
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+.codex
+.tools/
+.assets/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Local runtime / generated outputs
+logs/
+runs/
+runs_cfad/
+runs_cfad_replay_improved/
+runs_incremental/
+runs_incremental_nodistill_ocsoftmax_u/
+runs_ocsoftmax/
+runs_ocsoftmax_u/
+tmp/
+tmp_incremental_smoke/
+tmp_incremental_smoke2/
+tmp_incremental_wrapper/
+generated_architecture_figures/
+config/local_asvspoof_env.sh
+
+# Data / large files
+jd.rar
+聚合/
+结果.xlsx
+*.pt
+*.pth
+*.ckpt
+*.npz
+*.npy
+*.tsv
+*.json
+*.pdf
+*.png
+*.svg
+*.mmd
+
+# Keep source documents if needed later by force-adding explicitly
